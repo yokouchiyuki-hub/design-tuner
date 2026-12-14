@@ -673,13 +673,13 @@
     :host{all:initial}
     .panel,.fab,.box,.gboxes,.sel-margin,.sel-padding{-webkit-user-modify:read-only}
     *{box-sizing:border-box;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif}
-    .panel{position:fixed;top:10px;bottom:68px;width:340px;background:#fff;color:#1f2328;border:1px solid #d0d7de;border-radius:12px;
+    .panel{position:fixed;top:10px;bottom:68px;width:340px;background:#fffbe6;color:#1f2328;border:1px solid #d0d7de;border-radius:12px;
       box-shadow:0 10px 30px rgba(0,0,0,.18);display:flex;flex-direction:column;pointer-events:auto;font-size:12px;overflow:hidden}
     .panel.right{right:10px}.panel.left{left:10px}
     .fab{position:fixed;bottom:16px;right:16px;pointer-events:auto;background:#1f6feb;color:#fff;border:0;border-radius:999px;
       padding:10px 16px;font-size:13px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;display:none}
     .fab.open{background:#fff;color:#1f6feb;box-shadow:0 0 0 2px #1f6feb inset,0 6px 18px rgba(0,0,0,.25)}
-    header{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:10px 10px;border-bottom:1px solid #eaeef2;background:#f6f8fa;cursor:move;user-select:none;touch-action:none}
+    header{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:10px 10px;border-bottom:1px solid #eaeef2;background:#fff3c4;cursor:move;user-select:none;touch-action:none}
     header .icon{cursor:pointer}
     .dev{position:fixed;inset:0;background:#d5dae0;pointer-events:auto;display:flex;flex-direction:column}
     .dev[hidden]{display:none}
